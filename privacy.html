@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Velox VPN 隐私政策 / Privacy Policy</title>
+<style>
+  :root {
+    --bg: #f7f8fa;
+    --card: #ffffff;
+    --text: #1c2430;
+    --muted: #5b6675;
+    --line: #e4e8ee;
+    --accent: #0f6f4f;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+      "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    line-height: 1.75;
+    font-size: 15px;
+  }
+  header {
+    position: sticky; top: 0; z-index: 10;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid var(--line);
+  }
+  .bar {
+    max-width: 780px; margin: 0 auto; padding: 12px 20px;
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  }
+  .brand { font-weight: 700; font-size: 15px; letter-spacing: 0.3px; }
+  .brand span { color: var(--accent); }
+  .lang-toggle {
+    display: inline-flex; border: 1px solid var(--line); border-radius: 999px;
+    overflow: hidden; background: var(--card); flex-shrink: 0;
+  }
+  .lang-toggle button {
+    border: 0; background: transparent; color: var(--muted);
+    padding: 5px 14px; font-size: 13px; cursor: pointer; font-family: inherit;
+  }
+  .lang-toggle button.active { background: var(--accent); color: #fff; }
+  main {
+    max-width: 780px; margin: 24px auto 48px; padding: 32px 28px;
+    background: var(--card); border: 1px solid var(--line); border-radius: 14px;
+  }
+  h1 { font-size: 24px; margin-bottom: 4px; }
+  .updated { color: var(--muted); font-size: 13px; margin-bottom: 24px; }
+  h2 { font-size: 17px; margin: 26px 0 8px; padding-left: 10px; border-left: 3px solid var(--accent); }
+  p, li { color: var(--text); margin-bottom: 8px; }
+  ul { padding-left: 22px; margin-bottom: 8px; }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0 12px; font-size: 14px; }
+  th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { background: var(--bg); font-weight: 600; white-space: nowrap; }
+  .note { color: var(--muted); font-size: 13.5px; }
+  footer {
+    max-width: 780px; margin: 0 auto 40px; padding: 0 20px;
+    color: var(--muted); font-size: 12.5px; text-align: center;
+  }
+  [data-lang] { display: none; }
+  [data-lang].show { display: block; }
+  @media (max-width: 600px) { main { margin: 12px; padding: 22px 18px; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <div class="brand"><span>Velox VPN</span> · <span id="brand-doc">隐私政策</span></div>
+    <div class="lang-toggle" role="group" aria-label="Language">
+      <button id="btn-zh" type="button" onclick="setLang('zh')">中文</button>
+      <button id="btn-en" type="button" onclick="setLang('en')">English</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- 中文版 -->
+  <article data-lang="zh">
+    <h1>隐私政策</h1>
+    <p class="updated">生效日期：2026 年 11 月 30 日</p>
+    <p>Velox VPN（以下简称「本应用」）是一款本地 VPN / 代理客户端工具。我们深知隐私的重要性，本政策说明本应用如何处理你的信息。核心原则：<strong>所有数据仅保存在你的设备上，我们不收集、不上传任何个人信息。</strong></p>
+
+    <h2>一、我们不收集什么</h2>
+    <ul>
+      <li>不收集任何个人身份信息（姓名、手机号、邮箱、设备标识符等）。</li>
+      <li>无任何统计 / 分析 SDK，无广告 SDK，无崩溃数据上报。</li>
+      <li>不记录、不上传你的浏览记录或流量内容。</li>
+    </ul>
+
+    <h2>二、本地存储的数据</h2>
+    <p>以下数据仅存储在你设备的应用私有目录中，卸载应用即被清除：</p>
+    <ul>
+      <li><strong>节点与订阅</strong>：你添加或导入的代理节点、订阅链接及订阅配置。</li>
+      <li><strong>应用设置</strong>：路由模式、外观、语言、分应用代理名单等偏好。</li>
+      <li><strong>连接日志</strong>：Xray 内核运行日志，仅保存在本机，可随时在应用内清除。</li>
+      <li><strong>GEO 数据</strong>：下载后的 geoip.dat / geosite.dat 路由数据文件。</li>
+    </ul>
+    <p>你可以通过应用内的导出功能将节点 / 订阅导出为文件，导出位置由你自行选择。</p>
+
+    <h2>三、网络访问</h2>
+    <p>本应用的网络访问仅限于以下用途，不存在其他后台数据上传：</p>
+    <ul>
+      <li>连接<strong>你自己配置的代理服务器</strong>以转发流量。</li>
+      <li>从<strong>你填写的订阅服务器</strong>拉取订阅内容（手动更新，以及通过系统 WorkManager 在后台按你设置的周期自动更新；可在设置中关闭）。</li>
+      <li>从第三方源下载 GEO 路由数据（默认源为 jsDelivr CDN 上的 Loyalsoldier/v2ray-rules-dat 项目，可自定义下载地址）。下载时该第三方可能获取你的 IP 地址等常规网络请求信息，其行为受其自身隐私政策约束。</li>
+    </ul>
+
+    <h2>四、权限说明</h2>
+    <table>
+      <tr><th>权限</th><th>用途</th></tr>
+      <tr><td>VPN 服务</td><td>建立系统 VPN 隧道以转发流量（Android VpnService），连接时系统会弹出授权确认。</td></tr>
+      <tr><td>网络访问</td><td>连接代理服务器、拉取订阅、下载 GEO 数据。</td></tr>
+      <tr><td>相机</td><td>仅在你主动使用「扫码添加节点」时用于扫描二维码，不做其他用途。</td></tr>
+      <tr><td>读取已安装应用列表</td><td>仅用于「分应用代理」功能展示可选应用，列表不离开设备。</td></tr>
+      <tr><td>存储 / 文件</td><td>仅用于你主动发起的节点 / 订阅导入与导出。</td></tr>
+    </table>
+
+    <h2>五、第三方说明</h2>
+    <ul>
+      <li><strong>订阅服务器</strong>：由你自行配置，其数据处理行为由该服务器运营者负责，请仅使用你信任的订阅源。</li>
+      <li><strong>GEO 数据下载源</strong>：默认第三方 CDN / 开源项目，仅在下载数据文件时访问。</li>
+      <li><strong>开源组件</strong>：本应用使用的开源组件及其许可证见应用内「设置 → 其他 → 开源许可」页面。</li>
+    </ul>
+
+    <h2>六、数据安全与保留</h2>
+    <p>数据保存在应用私有存储中，受 Android 系统沙箱保护。连接日志按应用内滚动上限自动裁剪；卸载应用会删除全部本地数据。你也可在应用内随时清除日志或删除节点 / 订阅。</p>
+
+    <h2>七、儿童隐私</h2>
+    <p>本应用为网络工具类应用，不面向儿童设计，也不会有意收集任何用户（包括儿童）的个人信息。</p>
+
+    <h2>八、政策更新与联系我们</h2>
+    <p>本政策如有更新将在本页公布并更新生效日期。如有疑问或建议，可通过应用发布页反馈，或发送邮件至：<span class="note">[联系邮箱占位，待补充]</span>。</p>
+  </article>
+
+  <!-- English version -->
+  <article data-lang="en">
+    <h1>Privacy Policy</h1>
+    <p class="updated">Effective date: November 30, 2026</p>
+    <p>Velox VPN (the "App") is a local VPN / proxy client tool. This policy explains how the App handles your information. Core principle: <strong>all data stays on your device; we do not collect or upload any personal information.</strong></p>
+
+    <h2>1. What We Do Not Collect</h2>
+    <ul>
+      <li>No personal identity information (name, phone number, email, device identifiers, etc.).</li>
+      <li>No analytics SDKs, no ad SDKs, no crash reporting.</li>
+      <li>Your browsing history and traffic content are never recorded or uploaded.</li>
+    </ul>
+
+    <h2>2. Data Stored Locally</h2>
+    <p>The following data is stored only in the App's private directory on your device and is removed when you uninstall the App:</p>
+    <ul>
+      <li><strong>Nodes &amp; subscriptions</strong>: proxy nodes, subscription URLs and subscription configs you add or import.</li>
+      <li><strong>Settings</strong>: routing mode, appearance, language, per-app proxy lists and other preferences.</li>
+      <li><strong>Connection logs</strong>: Xray core runtime logs, kept on-device only and clearable in the App at any time.</li>
+      <li><strong>GEO data</strong>: downloaded geoip.dat / geosite.dat routing data files.</li>
+    </ul>
+    <p>You can export nodes / subscriptions to a file via the in-app export feature; you choose the export location.</p>
+
+    <h2>3. Network Access</h2>
+    <p>The App's network access is limited to the following purposes; there is no other background data upload:</p>
+    <ul>
+      <li>Connecting to <strong>proxy servers you configure yourself</strong> to forward traffic.</li>
+      <li>Fetching subscriptions from <strong>subscription servers you enter</strong> (manual updates, plus optional periodic background updates via Android WorkManager at the interval you set; can be disabled in Settings).</li>
+      <li>Downloading GEO routing data from third-party sources (default: the Loyalsoldier/v2ray-rules-dat project via the jsDelivr CDN; the URL is customizable). Such third parties may receive standard request information such as your IP address, governed by their own privacy policies.</li>
+    </ul>
+
+    <h2>4. Permissions</h2>
+    <table>
+      <tr><th>Permission</th><th>Purpose</th></tr>
+      <tr><td>VPN service</td><td>Establishes the system VPN tunnel to forward traffic (Android VpnService); the system shows a confirmation dialog when connecting.</td></tr>
+      <tr><td>Network access</td><td>Connecting to proxy servers, fetching subscriptions, downloading GEO data.</td></tr>
+      <tr><td>Camera</td><td>Used only when you actively scan a QR code to add a node; nothing else.</td></tr>
+      <tr><td>Installed apps list</td><td>Used only by the per-app proxy feature to show selectable apps; the list never leaves your device.</td></tr>
+      <tr><td>Storage / files</td><td>Used only for node / subscription import and export that you initiate.</td></tr>
+    </table>
+
+    <h2>5. Third Parties</h2>
+    <ul>
+      <li><strong>Subscription servers</strong>: configured by you; their data practices are the responsibility of their operators. Use only sources you trust.</li>
+      <li><strong>GEO data sources</strong>: third-party CDNs / open-source projects, accessed only when downloading data files.</li>
+      <li><strong>Open-source components</strong>: see "Settings → Other → Open Source Licenses" in the App for components and their licenses.</li>
+    </ul>
+
+    <h2>6. Data Security &amp; Retention</h2>
+    <p>Data is kept in the App's private storage, protected by the Android sandbox. Connection logs are automatically trimmed to an in-app rolling limit; uninstalling the App deletes all local data. You can also clear logs or delete nodes / subscriptions in the App at any time.</p>
+
+    <h2>7. Children's Privacy</h2>
+    <p>The App is a networking tool not designed for children, and it does not knowingly collect personal information from any user, including children.</p>
+
+    <h2>8. Changes &amp; Contact</h2>
+    <p>Updates to this policy will be published on this page with a revised effective date. For questions or suggestions, use the App's release page feedback channel, or email: <span class="note">[contact email placeholder, to be added]</span>.</p>
+  </article>
+</main>
+
+<footer>© 2026 Velox VPN · <span id="foot-doc">隐私政策</span></footer>
+
+<script>
+(function () {
+  var KEY = 'vpntool-lang';
+  function detect() {
+    // 优先级：URL 参数 > localStorage 记忆 > 浏览器语言
+    var m = /[?&]lang=(zh|en)\b/.exec(location.search);
+    if (m) return m[1];
+    try {
+      var saved = localStorage.getItem(KEY);
+      if (saved === 'zh' || saved === 'en') return saved;
+    } catch (e) {}
+    return (navigator.language || 'en').toLowerCase().indexOf('zh') === 0 ? 'zh' : 'en';
+  }
+  window.setLang = function (lang) {
+    try { localStorage.setItem(KEY, lang); } catch (e) {}
+    document.querySelectorAll('[data-lang]').forEach(function (el) {
+      el.classList.toggle('show', el.getAttribute('data-lang') === lang);
+    });
+    document.getElementById('btn-zh').classList.toggle('active', lang === 'zh');
+    document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+    var doc = lang === 'zh' ? '隐私政策' : 'Privacy Policy';
+    document.getElementById('brand-doc').textContent = doc;
+    document.getElementById('foot-doc').textContent = doc;
+    document.title = 'Velox VPN ' + doc;
+  };
+  setLang(detect());
+})();
+</script>
+</body>
+</html>
